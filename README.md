@@ -8,3 +8,7 @@
 
 - 🔭 Building AI tools and small projects
 - 🌱 Learning something new every day
+
+### 🧰 My favorite corners
+
+- [public-apis](https://github.com/starterhub-dev/public-apis) — a big collection of free public APIs
